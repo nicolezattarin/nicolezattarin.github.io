@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="List of the projects shown on the portfolio website" width="100%" />
+  <img src="assets/cover.png" alt="Cover: a laptop showing a portfolio grid next to a globe" width="100%" />
 </p>
 
 # Portfolio
